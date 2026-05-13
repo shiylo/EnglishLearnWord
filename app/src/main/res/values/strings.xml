@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">myenglsh</string>
+    <string name="button_skip">skip</string>
+    <string name="button_correct">Correct!</string>
+    <string name="title_wrong" translatable="false">Wrong!</string>
+    <string name="button_continue">Continue</string>
+</resources>
